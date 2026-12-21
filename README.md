@@ -77,3 +77,9 @@ git remote -v
 
 - ФИО: Велиханов Ашурбег Мадрудинович
 - Группа: ЭФБО 17-25
+
+## Ссылки
+
+- Репозиторий: https://github.com/Apel5in41k/kr1-html-css-shop
+- GitHub Pages: https://apel5in41k.github.io/kr1-html-css-shop/
+
